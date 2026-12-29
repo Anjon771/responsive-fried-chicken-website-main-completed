@@ -1,66 +1,48 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive fried chicken website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            
-         </section>
-
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            
-         </section>
-
-         <!--==================== ORDER ====================-->
-         <section class="order section" id="order">
-            
-         </section>
-
-         <!--==================== COMBO ====================-->
-         <section class="combo section" id="combo">
-            
-         </section>
-
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-      
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src="assets/js/scrollreveal.min.js"></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fried Chicken | Buckets to go</title>
+<meta name="claude:search" content="A fried chicken shop where pieces drop into a bucket as you scroll, with buckets and a combo to order, a crunch button and opening hours.">
+<meta name="description" content="A fried chicken shop where pieces drop into a bucket as you scroll, with buckets and a combo to order, a crunch button and opening hours.">
+<link rel="icon" href="img/d1.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/d1.webp" alt="" width="38">Fried Chicken</a>
+  <nav aria-label="Main"><a href="#fill">Fill a bucket</a><a href="#order">Order</a><a href="#visit">Hours</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <h1><span><i>Loud food</i></span></h1>
+  <img class="bk" src="img/bucket.webp" alt="A paper bucket piled high with fried chicken" width="753" height="800">
+  <div class="say"><p>You can hear it from the next table.</p><div class="row"><a class="btn" href="#order">Order a bucket</a><button id="crunch" type="button">Hear the crunch</button></div></div>
+</div><img class="fl f1" src="img/d1.webp" alt=""><img class="fl f2" src="img/d2.webp" alt=""><img class="fl f3" src="img/d3.webp" alt=""><img class="fl f4" src="img/d4.webp" alt=""><img class="fl f5" src="img/d5.webp" alt=""></section>
+<section class="fill" id="fill" data-pin><div class="stage"><div class="wrap fw">
+  <div><h2>Say when</h2><p class="n"><strong id="n">0</strong> <span id="nw">pieces</span></p><p id="who"></p></div>
+  <div class="tub" aria-hidden="true"><img src="img/d1.webp" alt="" style="left:27.2%;top:50.0%;width:24%;--r1:65deg;z-index:20"><img src="img/d6.webp" alt="" style="left:43.6%;top:50.1%;width:24%;--r1:-7deg;z-index:19"><img src="img/d4.webp" alt="" style="left:56.0%;top:47.6%;width:24%;--r1:25deg;z-index:18"><img src="img/d5.webp" alt="" style="left:74.7%;top:48.5%;width:24%;--r1:-44deg;z-index:17"><img src="img/d3.webp" alt="" style="left:25.7%;top:41.9%;width:24%;--r1:34deg;z-index:16"><img src="img/d2.webp" alt="" style="left:41.0%;top:42.5%;width:24%;--r1:29deg;z-index:15"><img src="img/d2.webp" alt="" style="left:58.8%;top:39.3%;width:24%;--r1:43deg;z-index:14"><img src="img/d2.webp" alt="" style="left:71.8%;top:42.9%;width:24%;--r1:-69deg;z-index:13"><img src="img/d2.webp" alt="" style="left:35.6%;top:34.8%;width:25%;--r1:-28deg;z-index:12"><img src="img/d6.webp" alt="" style="left:49.2%;top:34.8%;width:25%;--r1:68deg;z-index:11"><img src="img/d4.webp" alt="" style="left:66.0%;top:31.7%;width:25%;--r1:-20deg;z-index:10"><img src="img/d2.webp" alt="" style="left:40.7%;top:24.4%;width:25%;--r1:-28deg;z-index:9"><img src="img/d5.webp" alt="" style="left:57.6%;top:24.3%;width:25%;--r1:-70deg;z-index:8"><img src="img/d3.webp" alt="" style="left:50.7%;top:16.4%;width:25%;--r1:9deg;z-index:7">
+    <svg viewBox="0 0 400 260"><defs><clipPath id="b"><path d="M30 10h340l-46 236q-3 12-16 12H92q-13 0-16-12z"/></clipPath></defs><g clip-path="url(#b)"><rect width="400" height="260" fill="#fff"/><g fill="#1f43d6"><path d="M30 0h28.3L97 260h-20.6z"/><path d="M87 0h28.3L138 260h-20.6z"/><path d="M143 0h28.3L179 260h-20.6z"/><path d="M200 0h28.3L221 260h-20.6z"/><path d="M257 0h28.3L262 260h-20.6z"/><path d="M314 0h28.3L303 260h-20.6z"/></g></g><path d="M22 2h356v20H22z" fill="#fff"/><path d="M22 20h356" stroke="#1733a8" stroke-width="4"/><circle cx="200" cy="140" r="56" fill="#ffb000"/><text x="200" y="158" text-anchor="middle">Hot</text></svg></div>
+</div></div></section>
+<section class="order" id="order"><div class="wrap"><h2>Order</h2><div id="filter" role="group" aria-label="Filter the menu"></div><ul id="list"></ul></div></section>
+<section class="visit" id="visit"><div class="wrap two"><img src="img/white.webp" alt="A white paper bucket of fried chicken, tipped to one side" width="717" height="800" loading="lazy">
+  <div><h2>Open when you're hungry</h2><p id="now" class="now"></p><p>Every day from 5pm to 11pm. The last batch goes in at 10:40pm.</p><p>We fry in small batches, so a big order can take 20 minutes. It's worth it.</p></div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>Bring napkins</h2></div>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your order</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
